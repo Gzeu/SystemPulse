@@ -1,0 +1,15 @@
+# GitHub Agent Lab — workflow CI propus (adaptează pașii la proiectul tău)
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # TODO: adaugă pașii de build/test pentru limbajul acestui repo
+      - run: echo "CI minimal — completează pașii de build pentru acest proiect"
